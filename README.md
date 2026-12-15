@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Victor Rojas</h1>
-<h3 align="center">Career Support Coach Intern at 4Geeks Academy | Psychology + AI for people and talent</h3>
+<h3 align="center">Career Support Coach at 4Geeks Academy | Psychology + AI for people and talent</h3>
 
-- 💼 I'm currently working as a **Career Support Coach Intern** at **4Geeks Academy (GeekFORCE)**
+- 💼 I'm currently working as a **Career Support Coach** at **4Geeks Academy (GeekFORCE)**
 - 🎓 I'm studying **Psychology** at Universidad Metropolitana (graduating March 2027)
 - 🤖 I automate HR and job-search workflows with **AI (Claude, Claude Code, Lovable)**
 - 🌱 I'm currently learning **AI agents, automation and web development**
